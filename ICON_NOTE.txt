@@ -1,0 +1,2 @@
+Icon cinematic: trái tim đỏ thẫm nứt trên nền xanh đen, khung điện ảnh.
+File PNG 1024x1024; cần tạo bộ adaptive launcher icons Android khi hoàn tất dự án native.
